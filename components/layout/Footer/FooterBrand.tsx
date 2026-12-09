@@ -6,15 +6,17 @@ import Image from "next/image";
 export default function FooterBrand() {
   return (
     <div>
-      <Link href="/" className="group inline-flex items-center gap-2.5">
-         <span className="relative flex size-10 items-center justify-center rounded-xl bg-linear-to-br from-primary to-primary/60 text-lg font-extrabold text-primary-foreground shadow-md shadow-primary/30 transition-transform duration-300 group-hover:rotate-6 group-hover:scale-105">
-               <Image
-               src='/image/logo.WebP'
-               alt="logo"
-               width={100}
-               height={100}/>
-             </span>
-      </Link>
+     <Link href="/" className="group inline-flex items-center gap-2.5">
+  <span className="relative flex size-10 items-center justify-center transition-transform duration-300 group-hover:rotate-6 group-hover:scale-105">
+    <Image
+      src="/image/79879a3d-0480-41c6-b63f-85b4afb8dd9b.png"
+      alt="logo"
+      width={40}
+      height={40}
+      className="size-full rounded-xl object-cover"
+    />
+  </span>
+</Link>
 
       <p className="mt-4 max-w-sm text-sm leading-7 text-muted-foreground">
         {footerBrand.description}
